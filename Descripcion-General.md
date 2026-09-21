@@ -1,0 +1,8 @@
+En este apartado se definira la vision general del proyecto para la correcta definicion de requerimientos y futuros apartados que se deseen planificar
+
+<body lang="es-ES" link="#0000ff" vlink="#800000" dir="ltr">
+
+El 			proyecto tiene como finalidad diseñar e implementar un prototipo 			funcional de Observatorio Institucional de Datos para el Instituto 			Superior Tecnológico Sudamericano (ISTS), orientado a integrar, 			depurar, analizar y visualizar información académica relevante 			para apoyar la toma de decisiones de autoridades, coordinadores y 			responsables de procesos institucionales. 			 			Los 			practicantes trabajarán con fuentes de datos institucionales 			previamente autorizadas y anonimizadas, relacionadas 			principalmente con matrícula, permanencia estudiantil, 			rendimiento académico, evaluación docente y uso del entorno 			virtual de aprendizaje. A partir de ellas se construirán 			indicadores, procesos reproducibles de tratamiento de datos y 			tableros interactivos que permitan identificar tendencias, 			fortalezas, riesgos y oportunidades de mejora. 			El 			proyecto contará con el acompañamiento de docentes, autoridades 			y personal técnico del ISTS para comprender los procesos, validar 			los indicadores y revisar los entregables. La solución deberá 			priorizar la protección de datos personales, la trazabilidad de 			las fuentes, la facilidad de actualización y el uso de 			tecnologías sostenibles, preferentemente de código abierto.
+
+
+</body>
